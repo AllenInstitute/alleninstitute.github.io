@@ -1,108 +1,180 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
-    <title>The Allen Institute on Github</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>allen institute/open source</title>
+    <meta name="description" content="Open-source software from the Allen Institute: tools, APIs, and models that support access to our open data and research.">
+    <link rel="icon" type="image/svg+xml" href="images/brand/ai-lens-blue.svg">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/brand/ai-lens-blue-64.png">
+    <link rel="apple-touch-icon" href="images/brand/ai-lens-blue-180.png">
     <link rel="stylesheet" href="stylesheets/styles.css">
-    <link rel="stylesheet" href="stylesheets/pygment_trac.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-    <!--[if lt IE 9]>
-    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
   </head>
   <body>
-    <div class="wrapper">
-      <header>
-        <h1><img src="images/AllenInstitute_Logo_RGB.png"></img></h1>
+    <a class="skip" href="#main">Skip to content</a>
 
-        <p> 
-          The Allen Institute for Brain Science is dedicated to accelerating the understanding of how 
-	  the human brain works in health and disease. Using a big science approach, the Allen Institute 
-	  generates useful public resources used by researchers and organizations around the globe, drives 
-	  technological and analytical advances, and discover fundamental brain properties through integration 
-	  of experiments, modeling and theory.
-        </p>
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="topbar__logo" href="https://alleninstitute.org/">
+          <img src="images/brand/ai-logo-black-blue.png" width="1317" height="268" alt="Allen Institute">
+        </a>
+        <nav class="topnav" aria-label="Allen Institute sites">
+          <ul>
+            <li><a href="https://github.com/AllenInstitute">repositories</a></li>
+            <li><a href="https://alleninstitute.org/">alleninstitute.org</a></li>
+            <li><a href="https://brain-map.org/">brain-map.org</a></li>
+            <li><a href="https://alleninstitute.github.io/AllenSDK/">Allen SDK</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-        <p class="view">
-          <a href="https://github.com/AllenInstitute">GitHub Profile</a> |
-          <a href="https://alleninstitute.org/">Allen Institute for Brain Science</a> |
-          <a href="http://brain-map.org/">Allen Brain Atlas</a> |
-          <a href="http://alleninstitute.github.io/AllenSDK">Allen SDK</a>
-        </p>
-      </header>
-
-      <section>
-        
-        <h1> The Allen Institute on Github </h1>
-        
-        <p> 
-          The Allen Institute Github space hosts software packages that use or support access 
-	  to online projects, resources, publications and data sets affiliated with the Allen Institute.
-        </p>
-
-        <h1> <a href="http://www.alleninstitute.org/"><img src="images/AIBS Logo high res.png" style="max-width: 300px"></img></a> </h1>
-
-        <h2> Allen SDK </h2>
-
-        <p>
-          The Allen Institute for Brain Science has published the <a href="http://alleninstitute.github.io/AllenSDK">Allen Software Development Kit (SDK)</a>, 
-          which houses source code for reading and processing Allen Brain Atlas data.  
-          The Allen SDK focuses primarily on tools and analysis associated with the Allen Cell Types Database, Mouse Connectivity 
-	  Atlas, and Allen Brain Observatory. 
-        </p>
-
-        <h2> Allen Brain Atlas API </h2>
-
-        <p> 
-          The Allen Institute for Brain Science offers access to its published data through an 
-	  <a href="http://api.brain-map.org/">application programming interface (API)</a>. The API, documentation, and sample applications
-	  are made available to the community under the Allen Institute's <a href="http://alleninstitute.org/terms-of-use/">Terms of Use</a>. 
-	  The <a href="http://alleninstitute.github.io/AllenSDK">Allen SDK</a> provides Python classes, notebooks, and code samples to facilitate API use.
-        </p>
-	
-	<h2> Research & Publications </h2>
-	  
-	<p>		
-	  Scientists and engineers at the Allen Institute for Brain Science sometimes develop software tools and analysis 
-	  platforms for projects that are not available via <a href="http://www.brain-map.org">http://www.brain-map.org</a>.  
-	  Code is made available through GitHub for prototyping, user feedback or as supplementary files associated with 
-	  research publication.  The projects available on GitHub include the 
-	  <a href="https://github.com/AllenInstitute/nwb-api">NWB API</a>, an early prototype Python library 
-	  developed as part of the <a href="http://nwb.org/nwb-neurophysiology/">Neurodata Without Borders: Neurophysiology (NWB)</a>
-	  project. Code developed for <a href="https://github.com/AllenInstitute/GLIF_Teeter_et_al_2018">Generalized Leaky Integrate and 
-	  Fire (GLIF)</a> and <a href="https://github.com/AllenInstitute/biophys_optimize">biophysical</a> models derived from data 
-	  in the <a href="http://celltypes.brain-map.org">Allen Cell Types Database</a> is also available.
-	</p>
-        
-	<h2> Brain Modeling Toolkit (BMTK) </h2>
-	  
-	<p>
-	   The <a href="https://alleninstitute.github.io/bmtk/">Brain Modeling Toolkit (BMTK)</a> is a python-based software package 
-	   for creating and simulating large-scale neural network models. It supports building, simulation and analysis of models at 
-           different levels of resolution including biophysically detailed networks, point neuron networks, filter models, and 
-           population-level networks.
-	</p>
-
-        <h2> DiPDE </h2>
-        
-        <p>
-          <a href='http://alleninstitute.github.io/dipde'>DiPDE (dipde)</a> is a simulation platform for numerically solving the time
-	  evolution of coupled networks of neuronal populations. Instead of solving the subthreshold dynamics of individual model
-	  leaky-integrate-and-fire (LIF) neurons, dipde models the voltage distribution of a population of neurons with a single 
-	  population density equation. In this way, dipde can facilitate the fast exploration of mesoscale (population-level) network
-	  topologies, where large populations of neurons are treated as homogeneous with random fine-scale connectivity.
-        </p>	
-		
-		
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero__lens" src="images/brand/ai-lens-white.svg" alt="" aria-hidden="true">
+        <div class="wrap hero__inner">
+          <h1 id="hero-title" class="hero__title">allen&nbsp;institute/<wbr>open&nbsp;source</h1>
+          <p class="hero__lead">
+            The Allen Institute accelerates science for a healthier world through ambitious,
+            large-scale research initiatives we call <em>accelerators</em>. We generate foundational
+            knowledge, datasets, models, and tools&mdash;and share them openly&mdash;so people around
+            the world can build on our work.
+          </p>
+          <p class="hero__body">
+            Our GitHub space hosts software packages that use or support access to online projects,
+            resources, publications, and data sets affiliated with the Allen Institute.
+          </p>
+          <a class="button" href="https://github.com/AllenInstitute">browse all repositories/</a>
+        </div>
       </section>
 
-      <footer>
-        <p><small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
-      </footer>
-    </div>
-    <script src="javascripts/scale.fix.js"></script>
-    
+      <section class="group" aria-labelledby="brain-science">
+        <div class="wrap group__inner">
+          <div class="group__label">
+            <h2 id="brain-science">brain science/</h2>
+            <p>Data access, analysis tools, and models from our brain science research.</p>
+          </div>
+
+          <div class="projects">
+            <article class="project">
+              <h3>Allen SDK</h3>
+              <p>
+                The Allen Institute has published the Allen Software Development Kit (SDK), which
+                houses source code for reading and processing Allen Brain Atlas data. The Allen SDK
+                focuses primarily on tools and analysis associated with the
+                <a href="https://celltypes.brain-map.org/">Allen Cell Types Database</a>, Mouse
+                Connectivity Atlas, and Allen Brain Observatory.
+              </p>
+              <a class="cta" href="https://alleninstitute.github.io/AllenSDK/">visit the Allen SDK docs/</a>
+            </article>
+
+            <article class="project">
+              <h3>Allen Brain Atlas API</h3>
+              <p>
+                The Allen Institute offers access to its published data through an application
+                programming interface (API). The API, documentation, and sample applications are made
+                available to the community under the Allen Institute&rsquo;s
+                <a href="https://alleninstitute.org/legal/terms-of-use">Terms of Use</a>. The
+                <a href="https://alleninstitute.github.io/AllenSDK/">Allen SDK</a> provides Python
+                classes, notebooks, and code samples to facilitate API use.
+              </p>
+              <a class="cta" href="https://api.brain-map.org/">explore the API/</a>
+            </article>
+
+            <article class="project">
+              <h3>research and publications</h3>
+              <p>
+                Brain science researchers and engineers at the Allen Institute sometimes develop
+                software tools and analysis platforms for projects that are not available via
+                <a href="https://brain-map.org/">brain-map.org</a>. Code is made available through
+                GitHub for prototyping, user feedback, or as supplementary files associated with
+                research publications.
+              </p>
+              <p>
+                These include the <a href="https://github.com/AllenInstitute/nwb-api">NWB API</a>, an
+                early prototype Python library developed as part of the
+                <a href="https://www.nwb.org/">Neurodata Without Borders: Neurophysiology (NWB)</a>
+                project. Code developed for
+                <a href="https://github.com/AllenInstitute/GLIF_Teeter_et_al_2018">Generalized Leaky
+                Integrate and Fire (GLIF)</a> and
+                <a href="https://github.com/AllenInstitute/biophys_optimize">biophysical</a> models
+                derived from data in the
+                <a href="https://celltypes.brain-map.org/">Allen Cell Types Database</a> is also
+                available.
+              </p>
+            </article>
+
+            <article class="project">
+              <h3>Brain Modeling Toolkit (BMTK)</h3>
+              <p>
+                The Brain Modeling Toolkit is a Python-based software package for creating and
+                simulating large-scale neural network models. It supports building, simulation, and
+                analysis of models at different levels of resolution, including biophysically
+                detailed networks, point neuron networks, filter models, and population-level
+                networks.
+              </p>
+              <a class="cta" href="https://alleninstitute.github.io/bmtk/">visit the BMTK docs/</a>
+            </article>
+
+            <article class="project">
+              <h3>DiPDE</h3>
+              <p>
+                DiPDE (dipde) is a simulation platform for numerically solving the time evolution of
+                coupled networks of neuronal populations. Instead of solving the subthreshold dynamics
+                of individual model leaky-integrate-and-fire (LIF) neurons, dipde models the voltage
+                distribution of a population of neurons with a single population density equation.
+                In this way, dipde can facilitate the fast exploration of mesoscale (population-level)
+                network topologies, where large populations of neurons are treated as homogeneous
+                with random fine-scale connectivity.
+              </p>
+              <a class="cta" href="https://alleninstitute.github.io/dipde/">visit the DiPDE docs/</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="institute" aria-labelledby="across">
+        <div class="wrap">
+          <h2 id="across">across the institute/</h2>
+          <p class="institute__intro">
+            Teams across the Allen Institute share their code openly, too. Find more of our software
+            in these GitHub organizations.
+          </p>
+          <ul class="orgs">
+            <li>
+              <a class="org" href="https://github.com/AllenCell">
+                <span class="org__name">cell science/</span>
+                <span class="org__meta">Allen Institute for Cell Science<br>github.com/AllenCell</span>
+              </a>
+            </li>
+            <li>
+              <a class="org" href="https://github.com/AllenNeuralDynamics">
+                <span class="org__name">neural dynamics/</span>
+                <span class="org__meta">Allen Institute for Neural Dynamics<br>github.com/AllenNeuralDynamics</span>
+              </a>
+            </li>
+            <li>
+              <a class="org" href="https://github.com/aifimmunology">
+                <span class="org__name">immunology/</span>
+                <span class="org__meta">Allen Institute for Immunology<br>github.com/aifimmunology</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <a class="footer__logo" href="https://alleninstitute.org/">
+          <img src="images/brand/ai-wordmark-white.svg" width="1581" height="221" alt="Allen Institute">
+        </a>
+        <ul class="footer__links">
+          <li><a href="https://alleninstitute.org/">alleninstitute.org</a></li>
+          <li><a href="https://alleninstitute.org/legal/terms-of-use">terms of use</a></li>
+          <li>Hosted on GitHub Pages</li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>
